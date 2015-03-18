@@ -5,7 +5,7 @@ _This page will contain the results from the different implementations on differ
 To standardise the results we have chosen the Gray-Scott system, with toroidal topology. The figures are in Million cell-generations per second.
 
 | | System 1 | System 2 | System 3 | 3b | System 4 | System 5 | System 6 | others (please add) |
-|:|:---------|:---------|:---------|:---|:---------|:---------|:---------|:--------------------|
+|:--|:---------|:---------|:---------|:---|:---------|:---------|:---------|:--------------------|
 | [GrayScott](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott) | 84 | 117 | 67 |  | 126 | 14 | 9 |  |
 | [GrayScott\_double](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott_double) | 87 | 115 | 69 |  | 127 | 10 | 9 |  |
 | [GrayScott\_OpenCV](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott_OpenCV) | 97 |  |  |  | 117 |  |  |  |
