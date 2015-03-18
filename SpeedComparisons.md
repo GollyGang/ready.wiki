@@ -6,20 +6,20 @@ To standardise the results we have chosen the Gray-Scott system, with toroidal t
 
 | | System 1 | System 2 | System 3 | 3b | System 4 | System 5 | System 6 | others (please add) |
 |:--|:---------|:---------|:---------|:---|:---------|:---------|:---------|:--------------------|
-| [GrayScott](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott) | 84 | 117 | 67 |  | 126 | 14 | 9 |  |
-| [GrayScott\_double](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott_double) | 87 | 115 | 69 |  | 127 | 10 | 9 |  |
-| [GrayScott\_OpenCV](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott_OpenCV) | 97 |  |  |  | 117 |  |  |  |
-| [GrayScott\_OpenMP](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott_OpenMP) | 250 | 163 | 98 |  | 250 | 10 | 8 |  |
-| [GrayScott\_SSE](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott_SSE) | 540 | 450 | 315 |  | 490 | 18 | 27 |  |
-| [GrayScott\_SSE\_OpenMP](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott_SSE_OpenMP) | 1000 | 160-230<sup>1</sup> | 64-79<sup>1</sup> |  | 230-728<sup>1</sup> | 23 | 24 |  |
-| [GrayScott\_HWIVector](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott_HWIVector) (1 thread) | 540 | 455 | 285 |  | 478 | 26 | 27 |  |
+| [GrayScott](https://github.com/timhutton/ready/tree/initial_experiments/SpeedComparisons/GrayScott) | 84 | 117 | 67 |  | 126 | 14 | 9 |  |
+| [GrayScott\_double](https://github.com/timhutton/ready/tree/initial_experiments/SpeedComparisons%2FGrayScott_double) | 87 | 115 | 69 |  | 127 | 10 | 9 |  |
+| [GrayScott\_OpenCV](https://github.com/timhutton/ready/tree/initial_experiments/SpeedComparisons%2FGrayScott_OpenCV) | 97 |  |  |  | 117 |  |  |  |
+| [GrayScott\_OpenMP](https://github.com/timhutton/ready/tree/initial_experiments/SpeedComparisons%2FGrayScott_OpenMP) | 250 | 163 | 98 |  | 250 | 10 | 8 |  |
+| [GrayScott\_SSE](https://github.com/timhutton/ready/tree/initial_experiments/SpeedComparisons%2FGrayScott_SSE) | 540 | 450 | 315 |  | 490 | 18 | 27 |  |
+| [GrayScott\_SSE\_OpenMP](https://github.com/timhutton/ready/tree/initial_experiments/SpeedComparisons%2FGrayScott_SSE_OpenMP) | 1000 | 160-230<sup>1</sup> | 64-79<sup>1</sup> |  | 230-728<sup>1</sup> | 23 | 24 |  |
+| [GrayScott\_HWIVector](https://github.com/timhutton/ready/tree/initial_experiments/SpeedComparisons%2FGrayScott_HWIVector) (1 thread) | 540 | 455 | 285 |  | 478 | 26 | 27 |  |
 | HWIVector (2 threads) | 950 | 750 | 478 |  | 838 | 23 | 27 |  |
 | HWIVector (all threads) | 1710 | 825 | 675 |  | 1268 |  |  |  |
-| [GrayScott\_OpenCL](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott_OpenCL) | 3400 | 137 | 201 | 27 | 1760 | - | - |  |
-| [GrayScott\_OpenCL\_Local](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott_OpenCL_Local) | 3380 | 54 | 76 | 37 | 1400 | - | - |  |
-| [GrayScott\_OpenCL\_2x2](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott_OpenCL_2x2) | 2880 | 339 | 423 | 112 | 1860 | - | - |  |
-| [GrayScott\_OpenCL\_Image](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott_OpenCL_Image) | 2300 | note<sup>2</sup> | note<sup>2</sup> | 324 | note<sup>2</sup> | - | - |  |
-| [GrayScott\_OpenCL\_Image\_2x2](https://code.google.com/p/reaction-diffusion/source/browse/trunk#trunk%2FSpeedComparisons%2FGrayScott_OpenCL_Image_2x2) | 4400 | note<sup>2</sup> | note<sup>2</sup> | 437 | note<sup>2</sup> | - | - |  |
+| [GrayScott\_OpenCL](https://github.com/timhutton/ready/tree/initial_experiments/SpeedComparisons%2FGrayScott_OpenCL) | 3400 | 137 | 201 | 27 | 1760 | - | - |  |
+| [GrayScott\_OpenCL\_Local](https://github.com/timhutton/ready/tree/initial_experiments/SpeedComparisons%2FGrayScott_OpenCL_Local) | 3380 | 54 | 76 | 37 | 1400 | - | - |  |
+| [GrayScott\_OpenCL\_2x2](https://github.com/timhutton/ready/tree/initial_experiments/SpeedComparisons%2FGrayScott_OpenCL_2x2) | 2880 | 339 | 423 | 112 | 1860 | - | - |  |
+| [GrayScott\_OpenCL\_Image](https://github.com/timhutton/ready/tree/initial_experiments/SpeedComparisons%2FGrayScott_OpenCL_Image) | 2300 | note<sup>2</sup> | note<sup>2</sup> | 324 | note<sup>2</sup> | - | - |  |
+| [GrayScott\_OpenCL\_Image\_2x2](https://github.com/timhutton/ready/tree/initial_experiments/SpeedComparisons%2FGrayScott_OpenCL_Image_2x2) | 4400 | note<sup>2</sup> | note<sup>2</sup> | 437 | note<sup>2</sup> | - | - |  |
 
 **System 1:** Visual Studio 2008 (32-bit), Windows 7 (64-bit), Intel i7-2600 (4 cores, 8 threads) @ 3.4GHz, nVidia GeForce GTX 460 (962MB global memory, 48 KB local memory, local memory type: local) (Tim's desktop)
 
