@@ -20,4 +20,4 @@ Result:
 
 ![bunny_blender_rendered](https://user-images.githubusercontent.com/647092/107133352-286a8f80-68df-11eb-996f-bdea5a9e13a1.gif)
 
-(This was with the Eevee renderer. Can we do the same thing with Cycles?)
+(This was with the Eevee renderer. Cycles also supports the Vertex Node)
